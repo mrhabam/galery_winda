@@ -87,7 +87,7 @@
                         </div>
                         <div>
                             <h3>Jam Operasional</h3>
-                            <p>Senin – Sabtu: 08:00 - 21:00 WITA</p>
+                            <p>Setiap hari: 08:00 - 21:00 WITA</p>
                         </div>
                     </div>
                 </div>
